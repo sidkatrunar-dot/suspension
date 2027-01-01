@@ -2,6 +2,8 @@
 
 A random forest that picks a suspension mode (soft, medium or hard) from the pothole ahead and the vehicle's speed.
 
+**Live app:** https://sid-smart-suspension.streamlit.app (after a quiet spell it may need a minute to wake up)
+
 ## Results
 
 Tested on 330 samples held out from training (a 70/30 split). Overall accuracy is **91.5%** and macro F1 is **0.77**.
