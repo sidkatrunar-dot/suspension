@@ -81,6 +81,13 @@
       margin-top: 10px;
       background: #000;
     }
+    .card, .tbl { overflow-wrap: anywhere; }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+      body { margin: 16px; }
+      .tbl { display: block; overflow-x: auto; }
+      .tbl th, .tbl td { overflow-wrap: normal; }
+    }
   </style>
 </head>
 <body>

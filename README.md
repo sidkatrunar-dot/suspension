@@ -16,7 +16,7 @@ Medium is the weak spot: there are few examples of it, and the model misses most
 
 ![Confusion matrix](reports/images/confusion_matrix_full_70_30.png)
 
-Open `index.html` in a browser for the full report.
+Full report: https://sidkatrunar-dot.github.io/suspension/
 
 ## Run the demo
 
