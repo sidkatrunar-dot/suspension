@@ -17,7 +17,7 @@ def main():
 
     road_event = st.selectbox(
         "road_event",
-        ["smooth", "pothole_moderate", "pothole_deep", "rough", "moderate", "unknown"],
+        ["pothole_small", "pothole_moderate", "pothole_severe"],
         index=0
     )
 
@@ -50,4 +50,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

@@ -97,16 +97,16 @@
         <li>Train the model using the 70% part.</li>
         <li>Predict labels for the 30% test part and compare with the actual labels.</li>
       </ol>
-      <p class="small">Dataset: <code>/home/siddharth_s/projects/smart_adaptive_suspension/data/processed/final_ml_dataset.csv</code></p>
+      <p class="small">Dataset: <code>data/processed/final_ml_dataset.csv</code></p>
     </div>
 
     <div class="card">
       <h2 style="margin-top:0;">Key results</h2>
       <ul class="small"><li>Test accuracy (30% holdout): <span class='kpi'>0.9152</span></li><li>Macro F1-score: <span class='kpi'>0.7659</span></li><li>Weighted F1-score: <span class='kpi'>0.9069</span></li></ul>
       <p class="small">
-        Saved model: <code>/home/siddharth_s/projects/smart_adaptive_suspension/models/rf_best_mode_full_70_30.joblib</code><br/>
-        CSV report: <code>/home/siddharth_s/projects/smart_adaptive_suspension/reports/classification_report_full_70_30.csv</code><br/>
-        Examples CSV: <code>/home/siddharth_s/projects/smart_adaptive_suspension/reports/examples_actual_vs_predicted.csv</code>
+        Saved model: <code>models/rf_best_mode_full_70_30.joblib</code><br/>
+        CSV report: <code>reports/classification_report_full_70_30.csv</code><br/>
+        Examples CSV: <code>reports/examples_actual_vs_predicted.csv</code>
       </p>
     </div>
   </div>
@@ -462,17 +462,17 @@
 
   <h2>Actual vs Predicted (50 samples per chart)</h2>
   <p class="small">X-axis is sample index (shuffled order; not time). Y-axis is the class label.</p>
-  <img src="actual_vs_predicted_chunk_01.png" alt="Actual vs Predicted chunk"/>
-<img src="actual_vs_predicted_chunk_02.png" alt="Actual vs Predicted chunk"/>
-<img src="actual_vs_predicted_chunk_03.png" alt="Actual vs Predicted chunk"/>
-<img src="actual_vs_predicted_chunk_04.png" alt="Actual vs Predicted chunk"/>
-<img src="actual_vs_predicted_chunk_05.png" alt="Actual vs Predicted chunk"/>
+  <img src="reports/images/actual_vs_predicted_chunk_01.png" alt="Actual vs Predicted chunk"/>
+<img src="reports/images/actual_vs_predicted_chunk_02.png" alt="Actual vs Predicted chunk"/>
+<img src="reports/images/actual_vs_predicted_chunk_03.png" alt="Actual vs Predicted chunk"/>
+<img src="reports/images/actual_vs_predicted_chunk_04.png" alt="Actual vs Predicted chunk"/>
+<img src="reports/images/actual_vs_predicted_chunk_05.png" alt="Actual vs Predicted chunk"/>
 
   <h2>Confusion matrix</h2>
-  <img src="confusion_matrix_full_70_30_dark.png" alt="Confusion matrix"/>
+  <img src="reports/images/confusion_matrix_full_70_30_dark.png" alt="Confusion matrix"/>
 
   <h2>Extra visuals</h2>
-  <img src="test_class_distribution_30_dark.png" alt="Test set distribution"/>
-  <img src="per_class_recall_full_70_30_dark.png" alt="Per-class recall"/>
+  <img src="reports/images/test_class_distribution_30_dark.png" alt="Test set distribution"/>
+  <img src="reports/images/per_class_recall_full_70_30_dark.png" alt="Per-class recall"/>
 </body>
 </html>
