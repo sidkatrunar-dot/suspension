@@ -10,7 +10,7 @@ def load_model():
 
 def main():
     st.set_page_config(page_title="Smart Adaptive Suspension", layout="centered")
-    st.title("Smart Adaptive Suspension (Local Demo)")
+    st.title("Smart Adaptive Suspension")
     st.write("Enter road & speed values → get predicted suspension mode + confidence.")
 
     model = load_model()
